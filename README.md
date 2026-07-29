@@ -31,5 +31,5 @@ server. With 45746 in front of it, it runs them on someone else's.
 
 ## Credit
 
-Gabriel Hinostroza
-Camilo G. (Dédalo) — co-researcher on CVE-2026-45746
+* Gabriel Hinostroza
+* Camilo G. (Dédalo) — co-researcher on CVE-2026-45746
